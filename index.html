@@ -109,7 +109,7 @@
     <a href="https://plato-3d.github.io/">project page</a>
     <p></p>
     <p>
-    A 3D VLM that grounds its own reasoning: as it thinks in language, it emits referential tokens that decode into 3D masks, reads out object positions, and changes viewpoint to resolve relations like &ldquo;left&rdquo; or &ldquo;behind&rdquo;.
+    We propose a method that performs grounded chain-of-thought within a single VLM over a 3D scene. The model interleaves referential tokens in its reasoning that decode directly into 3D masks, with no external proposals or expert localizers, and calls geometric tools on the grounded objects. It can read out their 3D centroids, or apply a viewpoint transformation, which shifts the frame of the scene so the model can reason egocentrically about relations like &ldquo;left&rdquo; or &ldquo;behind&rdquo;.
     </p>
   </td>
 </tr>
@@ -137,7 +137,7 @@
     <a href="https://namanxkumar.github.io/pointmemnav/">project page</a>
     <p></p>
     <p>
-    A vision-language navigation policy that builds a streaming 3D voxel memory and points directly into it to set goals and plan moves.
+    A VLM navigation agent built around a streaming, world-aligned 3D feature memory, which fuses observations incrementally into a compact spatial representation instead of a growing sequence of 2D frames. The policy predicts 3D goal and affordance points anywhere in this memory, so it can navigate directly to targets seen long ago without re-exploring.
     </p>
   </td>
 </tr>
